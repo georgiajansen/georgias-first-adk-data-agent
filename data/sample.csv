@@ -1,0 +1,5 @@
+price,quantity,status
+10.0,2,OK
+12.5,1,OK
+9.9,4,FAIL
+15.0,3,OK
